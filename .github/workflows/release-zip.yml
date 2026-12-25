@@ -8,10 +8,12 @@ jobs:
   build-and-release:
     name: Build and Upload Release Zip
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       # git archive honours .gitattributes export-ignore, so the zip carries the
       # plugin only - no phpcs.xml, CI workflows or composer files.
