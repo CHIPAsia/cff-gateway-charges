@@ -1,5 +1,8 @@
 == Changelog ==
 
+= 1.0.2 - 2026-12-25 =
+* Security - Pinned GitHub Actions workflows to immutable commit SHAs and added least-privilege token permissions.
+
 = 1.0.1 - 2026-11-24 =
 * Fixed   - A settings field flagged as hidden is now actually hidden on the CHIP settings page. The shared stylesheet gave every field its own display value, which outranked the hidden flag.
 * Changed - Tested against PHP 8.6.
